@@ -1,0 +1,133 @@
+
+.pie {
+  background-color: var(--color-fondo-footer);
+  border-top: 1px solid var(--color-borde);
+  padding-block: var(--espacio-xl) var(--espacio-md);
+}
+
+.pie__contenedor {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espacio-lg);
+}
+
+@media (min-width: 640px) {
+  .pie__contenedor {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .pie__contenedor {
+    grid-template-columns: 1.4fr 0.8fr 1fr 1.2fr;
+  }
+}
+
+.pie__columna {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-sm);
+}
+
+.pie__marca {
+  gap: var(--espacio-md);
+}
+
+.pie__logo {
+  height: 90px;
+  width: auto;
+}
+
+.pie__descripcion {
+  color: var(--color-texto-mudo);
+  font-size: var(--tamano-sm);
+  line-height: 1.6;
+  max-width: 50ch;
+}
+
+.pie__titulo {
+  font-size: var(--tamano-sm);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-blanco);
+  text-align: center;
+}
+
+.pie__lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-xs);
+  text-align: center;
+}
+
+.pie__enlace {
+  color: var(--color-texto-mudo-claro);
+  font-size: var(--tamano-sm);
+  transition: color var(--transicion-rapida);
+  width: fit-content;
+  text-align: center;
+}
+
+.pie__enlace:hover {
+  color: var(--color-rojo);
+}
+
+.pie__columnaAncha {
+  gap: var(--espacio-md);
+}
+
+.pie__redes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-md);
+}
+
+.pie__redEnlace {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-blanco);
+  text-align: center;
+  transition:
+    color var(--transicion-rapida),
+    transform var(--transicion-rapida);
+}
+
+.pie__redEnlace:hover {
+  color: var(--color-rojo);
+  transform: translateY(-2px);
+}
+
+.pie__mapaContenedor {
+  border-radius: var(--radio-borde);
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+  line-height: 0;
+  text-align: center;
+}
+
+.pie__mapaContenedor iframe {
+  display: block;
+  text-align: center;
+}
+
+.pie__enlaceMapa {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--tamano-xs);
+  color: var(--color-texto-mudo-claro);
+  transition: color var(--transicion-rapida);
+  width: fit-content;
+  text-align: center;
+}
+
+.pie__enlaceMapa:hover {
+  color: var(--color-rojo);
+}
+
+@media (min-width: 768px) {
+  .pie__inferior {
+    padding-inline: var(--espacio-lg);
+  }
+}
